@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Python virtual environment
+.venv/
+
+# Claude configuration
+.claude/
+
+# Temporary Office lock files
+~$*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Archive
+Archive-2/
